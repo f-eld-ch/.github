@@ -19,7 +19,7 @@
 | --- | --- |
 | [sitrep](https://github.com/f-eld-ch/sitrep) | Die Software |
 | [sitrep.ch](https://github.com/f-eld-ch/sitrep.ch) | Website von sitrep (Funktionen, Blog, Dokumentation) |
-| [f-eld-ch.github.io](https://github.com/f-eld-ch/f-eld-ch.github.io) | Website des Vereins |
+| [f-eld.ch](https://github.com/f-eld-ch/f-eld.ch) | Website des Vereins |
 | [babs-icons](https://github.com/f-eld-ch/babs-icons) | Zivile Signaturen des BABS als Icons |
 | [package-repo](https://github.com/f-eld-ch/package-repo) | APT- und RPM-Paketquelle für sitrep |
 
