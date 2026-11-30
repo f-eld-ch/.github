@@ -13,6 +13,14 @@
 - [Demo-Umgebung](https://demo.sitrep.ch): ausprobieren (die Daten werden regelmässig gelöscht und sind potenziell für alle einsehbar)
 - [Quellcode](https://github.com/f-eld-ch/sitrep)
 
+<a href="https://www.star-history.com/?repos=f-eld-ch%2Fsitrep&type=date&releases=&legend=top-right">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/chart?repos=f-eld-ch/sitrep&type=date&theme=dark&legend=top-right" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/chart?repos=f-eld-ch/sitrep&type=date&legend=top-right" />
+   <img alt="Star History Chart" src="https://api.star-history.com/chart?repos=f-eld-ch/sitrep&type=date&legend=top-right" />
+ </picture>
+</a>
+
 ## Repositories
 
 | Repository | Inhalt |
